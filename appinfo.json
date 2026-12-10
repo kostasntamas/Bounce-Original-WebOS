@@ -1,0 +1,17 @@
+{
+  "id": "com.kostasntamas.bounceoriginal",
+  "version": "1.0.0",
+  "vendor": "kostasntamas",
+  "type": "web",
+  "main": "index.html",
+  "title": "Bounce Original",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "splashBackground": "splash.png",
+  "bgColor": "#51DAFE",
+  "iconColor": "#e8262a",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true,
+  "transparent": false,
+  "requiredACG": []
+}
