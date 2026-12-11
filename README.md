@@ -43,9 +43,17 @@ Levels you reach with the `1` / `3` cheats are unlocked in the level select.
 
 Requires webOS 4.0 or newer (2018+ TVs) — the game uses modern JavaScript (ES2015 classes).
 
-### Option A — Homebrew Channel (rooted TV)
+### Option A — Homebrew Channel (rooted TV, recommended)
 
-Download the `.ipk` from the [latest release](../../releases/latest), then install it with the Homebrew Channel / webOS Dev Manager, or from a PC with the webOS CLI as below.
+Add this repository to Homebrew Channel once, then install and update Bounce Original from the TV:
+
+1. Open **Homebrew Channel** → **Settings** and add this URL to the extra repositories:
+   ```
+   https://raw.githubusercontent.com/kostasntamas/Bounce-Original-WebOS/main/homebrew/apps.json
+   ```
+2. Go back to the app list, open **Bounce Original** and press **Install** (or **Update** when a new version is published).
+
+You can also download the `.ipk` directly from [`homebrew/packages`](homebrew/packages) and install it with webOS Dev Manager.
 
 ### Option B — webOS CLI (Developer Mode or rooted TV)
 
@@ -84,6 +92,8 @@ npx http-server .
 index.html            entry point + stage styling
 appinfo.json          webOS app descriptor
 icon.png, largeIcon.png, splash.png   webOS launcher icons / splash
+homebrew/             Homebrew Channel repository (apps.json, manifest, latest .ipk)
+scripts/release.mjs   builds and publishes a new version: node scripts/release.mjs 1.1.0 "notes"
 js/display.js         TV scaling, hi-res canvases, remote key codes, app exit
 js/input.js           in-game key state (arrows, OK, space)
 js/cheats.js          Nokia cheat codes 787898 / 787899
